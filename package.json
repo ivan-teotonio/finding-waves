@@ -1,0 +1,36 @@
+{
+  "name": "minha-api",
+  "version": "1.0.0",
+  "description": "Typescript Node.js API",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "yarn build && node dist/src/index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivan-teotonio/finding-waves.git"
+  },
+  "keywords": [],
+  "author": "Ivan Teotonio",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ivan-teotonio/finding-waves/issues"
+  },
+  "homepage": "https://github.com/ivan-teotonio/finding-waves#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/module-alias": "^2.0.4",
+    "@types/node": "^26.6.12",
+    "@typescript/native": "npm:typescript@^7.1.2",
+    "eslint": "^10.17.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.77.0"
+  },
+  "dependencies": {
+    "module-alias": "^2.3.5"
+  }
+}
