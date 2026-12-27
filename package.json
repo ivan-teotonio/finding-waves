@@ -4,10 +4,12 @@
   "description": "Typescript Node.js API",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "yarn build && node dist/src/index.js",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+      "dev": "tsx watch src/index.ts",
+      "typecheck": "tsc --noEmit",
+      "build": "tsc",
+      "start": "yarn build && node dist/src/index.js",
+      "lint": "eslint .",
+      "lint:fix": "eslint . --fix"
   },
   "repository": {
     "type": "git",
@@ -27,6 +29,7 @@
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.1.2",
     "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.77.0"
   },
@@ -34,3 +37,4 @@
     "module-alias": "^2.3.5"
   }
 }
+
